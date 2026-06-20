@@ -1,0 +1,5 @@
+com/aakash/todo/services/TaskService.class
+com/aakash/todo/TodoApplication.class
+com/aakash/todo/controllers/FrontController.class
+com/aakash/todo/model/Task.class
+com/aakash/todo/repository/TaskRepository.class
